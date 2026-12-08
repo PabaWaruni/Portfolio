@@ -101,6 +101,6 @@ marquee stops animating and becomes scrollable instead.
 `Hero` -> `About` (01) -> `Experience` (02) -> `Approach` (03) -> `Skills` (04)
 -> `Gallery` (05) -> `Contact` (06)
 
-**Gallery** holds event photos (NBQSA 2026, FLASH 2025). Add an entry to
+**Gallery** holds event photos (HDSE awards ceremony 2026, NBQSA 2026, FLASH 2025). Add an entry to
 `gallery` with the image, alt text and caption. Every photo is cropped to the
 same 4:3 tile, three to a row.

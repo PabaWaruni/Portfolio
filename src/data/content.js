@@ -7,6 +7,7 @@ import nbqsaStage from "../assets/img/nbqsa-stage.jpg";
 import flashTeam from "../assets/img/flash-team.jpg";
 import nbqsaWinners from "../assets/img/nbqsa-winners.jpg";
 import flashFinalists from "../assets/img/flash-finalists.jpg";
+import hdseConvocation from "../assets/img/hdse-convocation.jpg";
 
 export const profile = {
   name: "Paba Karunarathne",
@@ -177,6 +178,11 @@ export const experience = [
 
 export const gallery = [
   {
+    src: hdseConvocation,
+    alt: "Paba in a graduation gown receiving her Higher Diploma in Software Engineering on stage at the OUSL Diploma Certificate Awards Ceremony 2026",
+    caption: "Receiving the Higher Diploma in Software Engineering - Diploma Certificate Awards Ceremony 2026, OUSL Kandy Regional Centre",
+  },
+  {
     src: nbqsaTeam,
     alt: "The Leaf Sense team holding the bronze trophy and certificate at the National ICT Awards NBQSA 2026",
     caption: "Team Leaf Sense with the Bronze Award - National ICT Awards, NBQSA 2026",
@@ -208,7 +214,13 @@ export const education = [
     qualification: "Bachelor of Software Engineering Honours (BSE)",
     institution: "The Open University of Sri Lanka",
     period: "2021 - Present",
-    note: "Undergraduate",
+    note: "In progress - the next step after the Higher Diploma",
+  },
+  {
+    qualification: "Higher Diploma in Software Engineering",
+    institution: "The Open University of Sri Lanka",
+    period: "Completed April 2026",
+    note: "Awarded at the Diploma Certificate Awards Ceremony 2026, Kandy Regional Centre",
   },
   {
     qualification: "G.C.E. Advanced Level - Physical Science with ICT",
