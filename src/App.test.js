@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, fireEvent } from "@testing-library/react";
 import App from "./App";
 import {
   processSteps,
@@ -57,6 +57,17 @@ test("renders every gallery photo with its caption", () => {
   gallery.forEach((g) => {
     expect(screen.getByText(g.caption)).toBeInTheDocument();
   });
+});
+
+test("opens a gallery photo in the viewer and closes it", () => {
+  render(<App />);
+  fireEvent.click(screen.getByLabelText(`View photo: ${gallery[0].caption}`));
+  const dialog = screen.getByRole("dialog");
+  expect(dialog).toHaveAttribute("aria-label", gallery[0].caption);
+  fireEvent.click(screen.getByLabelText("Next photo"));
+  expect(screen.getByRole("dialog")).toHaveAttribute("aria-label", gallery[1].caption);
+  fireEvent.keyDown(document, { key: "Escape" });
+  expect(screen.queryByRole("dialog")).toBeNull();
 });
 
 test("exposes the CV download and contact email", () => {
