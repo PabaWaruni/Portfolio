@@ -138,7 +138,7 @@ export const experience = [
     role: "Project Coordinator & QA Engineer",
     company: "MAD Studios Media and Design",
     period: "Jan 2026 - Present",
-    type: "Part time",
+    type: "Full time",
     current: true,
     impact: "Owns the path from ticket to verified release on a live ticket-selling platform.",
     points: [
