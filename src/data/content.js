@@ -136,7 +136,7 @@ export const tools = [
 export const experience = [
   {
     role: "Project Coordinator & QA Engineer",
-    company: "MAD Studios Media and Design",
+    company: "MAD Studios, Media and Design",
     period: "Jan 2026 - Present",
     type: "Full time",
     current: true,
